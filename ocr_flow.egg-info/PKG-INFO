@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: ocr-flow
+Version: 0.1.0
+Summary: Agentic OCR and structured extraction platform for untrusted scanned documents.
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.111
+Requires-Dist: uvicorn[standard]>=0.30
+Requires-Dist: python-multipart>=0.0.9
+Requires-Dist: pydantic>=2.7
+Requires-Dist: pydantic-settings>=2.3
+Requires-Dist: httpx>=0.27
+Requires-Dist: pdfplumber>=0.11
+Requires-Dist: pypdf>=4.2
+Requires-Dist: pillow>=10.3
+Requires-Dist: jinja2>=3.1
+Provides-Extra: local-ocr
+Requires-Dist: pytesseract>=0.3.13; extra == "local-ocr"
+Provides-Extra: dev
+Requires-Dist: pytest>=8.2; extra == "dev"
+Requires-Dist: ruff>=0.5; extra == "dev"
+Requires-Dist: reportlab>=4.2; extra == "dev"
